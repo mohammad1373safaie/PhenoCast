@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "study_id": "demo_study",
+  "data_mode": "synthetic",
+  "timezone": "Asia/Tehran",
+  "target": {
+    "column": "stress",
+    "construct": "academic_stress",
+    "instrument_id": "TO_BE_DEFINED",
+    "horizon_calendar_days": 1,
+    "prediction_cutoff": "end_of_local_day",
+    "scale_min": 0.0,
+    "scale_max": 10.0
+  },
+  "evaluation": {
+    "scenario": "known_participant_future",
+    "split": "chronological",
+    "train_fraction": 0.60,
+    "validation_fraction": 0.20,
+    "test_fraction": 0.20,
+    "primary_metric": "participant_macro_mae",
+    "min_calendar_days": 24,
+    "min_train_pairs": 20,
+    "min_validation_pairs": 8,
+    "min_test_pairs": 8
+  },
+  "hybrid": {
+    "variant": "reference_residual_bias",
+    "ridge_alpha": 10.0,
+    "history_window_days": 28,
+    "min_personal_errors": 3,
+    "shrinkage": 5.0,
+    "gate_penalty": 0.01,
+    "gate_bound": 8.0,
+    "rf_n_estimators": 80,
+    "rf_max_depth": 5,
+    "rf_min_samples_leaf": 8
+  },
+  "seed": 7
+}

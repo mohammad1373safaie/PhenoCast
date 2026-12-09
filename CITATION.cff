@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use PhenoCast in your research, please cite it using the metadata below."
+title: "PhenoCast: An Open-Source Digital Phenotyping Platform and Weighted Geometric Hybrid Gate for Interpretable, Cold-Start-Resilient Psychological Forecasting"
+version: "1.0.0"
+date-released: "2026-12-09"
+license: "MIT"
+type: software
+authors:
+  - family-names: "Safaei Asadabad"
+    given-names: "Mohammadreza"
+    affiliation: "Department of Psychology, Shiraz University, Shiraz, Iran"
+  - family-names: "Jokar"
+    given-names: "Bahram"
+    affiliation: "Department of Psychology, Shiraz University, Shiraz, Iran"
+  - family-names: "Khounjoush"
+    given-names: "Farshad"
+    affiliation: "Department of Computer Science and Engineering, Shiraz University, Shiraz, Iran"
+keywords:
+  - digital phenotyping
+  - academic stress forecasting
+  - longitudinal psychology
+  - Simpson's paradox
+  - Empirical Bayes shrinkage
+  - cold-start personalization
+  - SHAP
+  - signal detection theory
+  - open-source research software

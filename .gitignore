@@ -1,0 +1,36 @@
+# Python virtual environments & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+
+# PyInstaller build & distribution artifacts (upload zipped binaries under GitHub Releases)
+build/
+dist/
+
+# Local PhenoCast runtime outputs, logs & snapshots (keep repo clean & private)
+workspace/
+*.log
+*_snapshot.txt
+raw_output.txt
+Screenshot *.png
+feature_importance.csv
+REPORT_FA.md
+.phenocast_prefs.json
+user_prefs.json
+
+# External third-party raw datasets (users download directly from official sources)
+data/
+datasets/
+*.parquet
+*.zip
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
