@@ -27,7 +27,7 @@
 
 ### Option A — Prebuilt Windows Executable (No Python Required)
 For researchers who prefer zero setup:
-1. Open the [**Releases**](https://github.com/<YOUR_USERNAME>/PhenoCast/releases) page and download `PhenoCast_v1.0.0_Windows.zip`.
+1. Open the [**Releases**](https://github.com/mohammad1373safaie/PhenoCast/releases) page and download `PhenoCast_v1.0.0_Windows.zip`.
 2. Extract the archive and double-click **`PhenoCast.exe`**.
 
 ### Option B — One-Click Windows Auto-Installer (Recommended for Source Code)
@@ -40,7 +40,7 @@ For researchers who prefer zero setup:
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/<YOUR_USERNAME>/PhenoCast.git
+git clone https://github.com/mohammad1373safaie/PhenoCast.git
 cd PhenoCast
 
 # 2. Create and activate a virtual environment
