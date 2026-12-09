@@ -70,7 +70,7 @@ python run_phenocast.py
 
 <div dir="ltr">
 
-> Safaei Asadabad, M., Jokar, B., & Khounjoush, F. (2026). *PhenoCast: An Open-Source Digital Phenotyping Platform and Weighted Geometric Hybrid Gate for Interpretable, Cold-Start-Resilient Psychological Forecasting* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/[Insert Zenodo v1.0.0 DOI]
+> Safaei Asadabad, M., Jowkar, B., & Khunjush, F. (2026). *PhenoCast: An Open-Source Platform and Weighted Geometric Hybrid Gate for Interpretable, Adaptive Psychological Forecasting* (Version 1.0.0) [Computer software]. Figshare. https://doi.org/10.6084/m9.figshare.35262808
 
 </div>
 
