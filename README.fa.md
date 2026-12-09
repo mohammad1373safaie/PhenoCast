@@ -29,7 +29,7 @@
 
 ### روش اول — نسخه آماده ویندوز (بدون نیاز به نصب پایتون)
 مناسب برای پژوهشگرانی که می‌خواهند بدون هیچ تنظیماتی نرم‌افزار را اجرا کنند:
-1. وارد صفحه [**Releases**](https://github.com/<YOUR_USERNAME>/PhenoCast/releases) شوید و فایل `PhenoCast_v1.0.0_Windows.zip` را دانلود کنید.
+1. وارد صفحه [**Releases**](https://github.com/mohammad1373safaie/PhenoCast/releases) شوید و فایل `PhenoCast_v1.0.0_Windows.zip` را دانلود کنید.
 2. فایل را از حالت فشرده خارج کنید و روی **`PhenoCast.exe`** دابل‌کلیک کنید.
 
 ### روش دوم — نصب خودکار یک‌کلیکی روی سورس‌کد در ویندوز (پیشنهادی)
@@ -43,7 +43,7 @@
 <div dir="ltr">
 
 ```bash
-git clone https://github.com/<YOUR_USERNAME>/PhenoCast.git
+git clone https://github.com/mohammad1373safaie/PhenoCast.git
 cd PhenoCast
 python -m venv .venv
 # Windows PowerShell:
