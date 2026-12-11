@@ -20,23 +20,21 @@
 ## System Requirements
 
 - **OS:** Windows 10/11, macOS, or Linux
-- **Python:** 3.10 or higher *(automatically installed by `Install_PhenoCast.bat` on Windows, or not required when using the prebuilt Release binary)*
+- **Python:** 3.10 or higher *(automatically installed by `Install_PhenoCast.bat` on Windows)*
 - **Hardware:** Standard multi-core CPU, ≥ 8 GB RAM (no GPU or internet connection required during execution)
 
 ## Installation & Quick Start
 
-### Option A — Prebuilt Windows Executable (No Python Required)
-For researchers who prefer zero setup:
-1. Open the [**Releases**](https://github.com/mohammad1373safaie/PhenoCast/releases) page and download `PhenoCast_v1.0.0_Windows.zip`.
-2. Extract the archive and double-click **`PhenoCast.exe`**.
+PhenoCast is installed directly from this source repository (no separate GitHub Releases package is required). All results reported in the companion manuscript were generated with pinned commit [`792e901`](https://github.com/mohammad1373safaie/PhenoCast/tree/792e901381c08c347583822211f5f2a69368cba5) on `main`.
 
-### Option B — One-Click Windows Auto-Installer (Recommended for Source Code)
-1. Download or clone this repository.
+### Option A — One-Click Windows Auto-Installer (Recommended)
+1. Download or clone this repository (**Code → Download ZIP** or `git clone`).
 2. Double-click **`Install_PhenoCast.bat`**.
    - Automatically checks for Python 3.10+; if missing, installs Python 3.11 automatically.
    - Creates an isolated `.venv`, installs all dependencies from `requirements.txt`, and launches **PhenoCast**.
 
-### Option C — Manual Python Installation (Windows / macOS / Linux)
+### Option B — Manual Python Installation (Windows / macOS / Linux)
+
 
 ```bash
 # 1. Clone the repository
